@@ -1,0 +1,18 @@
+{
+    "name": "pkg3",
+    "version": "1.0.0",
+    "description": "pkg1",
+    "scripts": {
+        "build": "tsdown --dts ./src/index.ts --outDir ./dist"
+    },
+    "type": "module",
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        }
+    },
+    "dependencies": {
+        "pkg2": "workspace:*"
+    }
+}

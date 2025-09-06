@@ -1,0 +1,14 @@
+{
+    "name": "pkg1",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "build": "tsdown --dts ./src/index.ts --outDir ./dist"
+    },
+    "exports": {
+        ".": {
+            "types": "./dist/index.d.ts",
+            "default": "./dist/index.js"
+        }
+    }
+}
